@@ -1,0 +1,27 @@
+{
+  "name": "meat-proxy",
+  "description": "Spot the AI code in a side-by-side diff. Pre-2022 open-source commits vs. AI models writing the same function.",
+  "private": true,
+  "version": "0.1.0",
+  "license": "AGPL-3.0",
+  "type": "module",
+  "scripts": {
+    "pack": "node scripts/pack-specimens.mjs",
+    "dev": "node scripts/pack-specimens.mjs && vite",
+    "build": "node scripts/pack-specimens.mjs && tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "highlight.js": "^11.11.1",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}

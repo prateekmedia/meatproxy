@@ -1,0 +1,48 @@
+def send(
+    self,
+    request: Request,
+    *,
+    stream: bool = False,
+    auth: typing.Union[AuthTypes, UseClientDefault] = USE_CLIENT_DEFAULT,
+    follow_redirects: typing.Union[bool, UseClientDefault] = USE_CLIENT_DEFAULT,
+) -> Response:
+    """
+    Send a request.
+
+    The request is sent as-is, unmodified.
+
+    Typically you'll want to build one with `Client.build_request()`
+    so that any client-level configuration is merged into the request,
+    but passing an explicit `httpx.Request()` is supported as well.
+
+    See also: [Request instances][0]
+
+    [0]: /advanced/#request-instances
+    """
+    if self._state == ClientState.CLOSED:
+        raise RuntimeError("Cannot send a request, as the client has been closed.")
+
+    self._state = ClientState.OPENED
+    follow_redirects = (
+        self.follow_redirects
+        if isinstance(follow_redirects, UseClientDefault)
+        else follow_redirects
+    )
+
+    auth = self._build_request_auth(request, auth)
+
+    response = self._send_handling_auth(
+        request,
+        auth=auth,
+        follow_redirects=follow_redirects,
+        history=[],
+    )
+    try:
+        if not stream:
+            response.read()
+
+        return response
+
+    except Exception as exc:
+        response.close()
+        raise exc

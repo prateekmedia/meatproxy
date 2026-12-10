@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b1533" />
+      <stop offset="100%" stop-color="#0f111a" />
+    </linearGradient>
+    <linearGradient id="meat" x1="20" y1="24" x2="108" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff5a6e" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="3" />
+
+  <!-- Stylized steak silhouette with cream fat cap -->
+  <g transform="rotate(-8 64 64)">
+    <path
+      d="M36 28C54 20 86 24 100 42C112 58 108 86 90 98C72 110 42 106 28 92C16 80 18 58 24 44C27 36 30 31 36 28Z"
+      fill="#fff5f5"
+    />
+    <path
+      d="M39 34C54 27 82 31 94 46C104 59 101 82 86 92C71 102 45 99 33 87C23 77 25 59 30 47C32 41 35 36 39 34Z"
+      fill="url(#meat)"
+    />
+    <!-- Tiny round steak bone -->
+    <circle cx="43" cy="49" r="9" fill="#fff5f5" />
+    <circle cx="43" cy="49" r="4.2" fill="#e2b8b8" />
+  </g>
+
+  <!-- Crisp </> code brackets stamped across the meat -->
+  <g stroke="#ffffff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M51 66 L39 76 L51 86" />
+    <path d="M68 62 L60 90" />
+    <path d="M77 66 L89 76 L77 86" />
+  </g>
+</svg>
