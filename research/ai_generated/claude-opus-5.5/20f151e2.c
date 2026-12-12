@@ -1,5 +1,3 @@
-/* Parse exactly four hex digits. Returns 0 on any invalid digit, which
- * callers treat as an error since U+0000 is rejected separately. */
 static unsigned parse_hex4(const unsigned char * const input)
 {
     unsigned int h = 0;

@@ -1,5 +1,3 @@
-// DebugFlags prints, for every command in the tree, which flags it owns and
-// whether each one is local or persistent. Intended for debugging only.
 func (c *Command) DebugFlags() {
 	c.Println("DebugFlags called on", c.Name())
 

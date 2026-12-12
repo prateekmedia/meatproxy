@@ -1,4 +1,3 @@
-// Increment adds n to a numeric item. Floats are incremented by float64(n).
 func (c *cache) Increment(k string, n int64) error {
 	c.mu.Lock()
 	defer c.mu.Unlock()

@@ -1,5 +1,3 @@
-// ClientIP returns the best guess at the real client IP. Forwarding headers
-// are only honoured when the direct peer is a trusted proxy.
 func (c *Context) ClientIP() string {
 	validateHeader := func(header string) (clientIP string, valid bool) {
 		if header == "" {

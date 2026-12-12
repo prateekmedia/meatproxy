@@ -1,9 +1,3 @@
-/// Wraps `func` in a heap-allocated job that the registry will run on some
-/// worker thread, keeping the registry alive until the job finishes.
-///
-/// # Safety
-///
-/// The returned `JobRef` must be executed exactly once; it owns the boxed job.
 unsafe fn spawn_job<F>(func: F, registry: &Arc<Registry>) -> JobRef
 where
     F: FnOnce() + Send + 'static,

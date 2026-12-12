@@ -1,5 +1,3 @@
-// EqualMatch succeeds only when the pattern matches the whole text, ignoring
-// leading and trailing whitespace in the text.
 func EqualMatch(caseSensitive bool, normalize bool, forward bool, text *util.Chars, pattern []rune, withPos bool, slab *util.Slab) (Result, *[]int) {
 	if text == nil {
 		return Result{-1, -1, 0}, nil

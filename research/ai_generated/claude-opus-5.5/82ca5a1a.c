@@ -1,4 +1,3 @@
-/* Like sdscatprintf() but takes a va_list. */
 sds sdscatvprintf(sds s, const char *fmt, va_list ap) {
     char staticbuf[1024];
     char *buf = staticbuf;

@@ -1,5 +1,3 @@
-// WatchChannel streams updates for the provider's path. The returned bool
-// channel stops the watch when closed or written to.
 func (rc remoteConfigProvider) WatchChannel(rp config.RemoteProvider) (<-chan *config.RemoteResponse, chan bool) {
 	quit := make(chan bool)
 	out := make(chan *config.RemoteResponse)

@@ -1,5 +1,3 @@
-/* Insert a newline at the cursor, splitting the current row if the cursor
- * is in the middle of it, and move the cursor to the start of the new line. */
 void editorInsertNewline(void) {
     int filerow = E.rowoff + E.cy;
     int filecol = E.coloff + E.cx;

@@ -1,5 +1,3 @@
-/// Parses a JSON escape sequence and discards the value. Assumes the
-/// previous byte read was a backslash.
 fn ignore_escape<'de, R>(read: &mut R) -> Result<()>
 where
     R: ?Sized + Read<'de>,

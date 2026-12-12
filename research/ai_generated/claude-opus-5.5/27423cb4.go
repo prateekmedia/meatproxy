@@ -1,5 +1,3 @@
-// PrefixMatch succeeds when the text (after leading whitespace, unless the
-// pattern itself starts with whitespace) begins with the pattern.
 func PrefixMatch(caseSensitive bool, normalize bool, forward bool, text *util.Chars, pattern []rune, withPos bool, slab *util.Slab) (Result, *[]int) {
 	if len(pattern) == 0 {
 		return Result{0, 0, 0}, nil

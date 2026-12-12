@@ -1,6 +1,3 @@
-// isPathShadowedInFlatMap reports the first prefix of path that already holds
-// a value in mi (a flat, dot-keyed map). An empty string means the path is
-// not shadowed.
 func (v *Loader) isPathShadowedInFlatMap(path []string, mi interface{}) string {
 	var flat map[string]interface{}
 	switch m := mi.(type) {

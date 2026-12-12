@@ -1,9 +1,3 @@
-/// Splits the producer's range into two producers covering `[0, index)` and
-/// `[index, len)`.
-///
-/// # Panics
-///
-/// Panics if `index > self.len()`.
 fn split_at(self, index: usize) -> (Self, Self) {
     assert!(
         index <= self.slice.len(),

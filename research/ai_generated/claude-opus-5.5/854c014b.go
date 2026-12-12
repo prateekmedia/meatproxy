@@ -1,5 +1,3 @@
-// TrimLength returns the length of the content once leading and trailing
-// whitespace is removed. The value is cached after the first call.
 func (chars *Chars) TrimLength() uint16 {
 	if chars.trimLengthKnown {
 		return chars.trimLength

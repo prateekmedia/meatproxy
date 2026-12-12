@@ -1,8 +1,3 @@
-/// Slow path for decimals that don't fit the fast parser. The integer digits
-/// are already in `self.scratch`; this appends the fractional digits and
-/// hands off to the exponent or final conversion.
-#[cfg(feature = "float_roundtrip")]
-#[cold]
 fn parse_long_decimal(&mut self, positive: bool, integer_end: usize) -> Result<f64> {
     let mut at_least_one_digit = integer_end < self.scratch.len();
 

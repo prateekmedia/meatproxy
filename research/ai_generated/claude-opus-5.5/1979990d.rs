@@ -1,7 +1,3 @@
-/// In-place big integer addition: `x[xstart..] += y`.
-///
-/// Starting at `xstart` lets callers add a shifted value without padding
-/// `y` with leading zero limbs.
 pub fn iadd_impl(x: &mut Vec<Limb>, y: &[Limb], xstart: usize) {
     // Make sure `x` is long enough to hold every limb of `y`.
     let needed = xstart + y.len();

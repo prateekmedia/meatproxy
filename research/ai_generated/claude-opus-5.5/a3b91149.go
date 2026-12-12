@@ -1,5 +1,3 @@
-// ParseFlags merges persistent flags from the command tree into this
-// command's flag set and parses args against it.
 func (c *Command) ParseFlags(args []string) error {
 	if c.DisableFlagParsing {
 		return nil

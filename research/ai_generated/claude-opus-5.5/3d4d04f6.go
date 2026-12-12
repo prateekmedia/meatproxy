@@ -1,5 +1,3 @@
-// IncrementFloat adds n to a float32 or float64 item. Pass a negative n to
-// decrement.
 func (c *cache) IncrementFloat(k string, n float64) error {
 	c.mu.Lock()
 	defer c.mu.Unlock()

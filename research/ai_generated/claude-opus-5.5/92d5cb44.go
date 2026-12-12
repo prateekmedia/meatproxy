@@ -1,5 +1,3 @@
-// BasicAuthForRealm returns middleware enforcing HTTP Basic auth against the
-// given accounts. An empty realm defaults to "Authorization Required".
 func BasicAuthForRealm(accounts Accounts, realm string) HandlerFunc {
 	type authPair struct {
 		header string

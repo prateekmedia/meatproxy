@@ -1,5 +1,3 @@
-/* Prepare the file descriptors for one stdio slot of a child process.
- * fds[0] is our end, fds[1] the child's end. Returns 0 or a UV_E* error. */
 static int uv__process_init_stdio(uv_stdio_container_t* container, int fds[2]) {
   int mask;
   int fd;

@@ -1,10 +1,3 @@
-/// Creates a consumer over the spare capacity being collected into, runs
-/// `scope_fn` with it, and then commits the written elements to the vector.
-///
-/// # Panics
-///
-/// Panics if the consumer did not write exactly the reserved number of
-/// elements.
 fn with_consumer<F>(mut self, scope_fn: F)
 where
     F: FnOnce(CollectConsumer<'_, T>) -> CollectResult<'_, T>,

@@ -1,8 +1,3 @@
-/// Deserializes a JSON string (or array of byte values) as raw bytes.
-///
-/// The string's escapes are processed but the result is not checked for
-/// valid UTF-8, so non-UTF-8 data round-trips as long as it was written as
-/// escaped bytes.
 fn deserialize_bytes<V>(self, visitor: V) -> Result<V::Value>
 where
     V: de::Visitor<'de>,

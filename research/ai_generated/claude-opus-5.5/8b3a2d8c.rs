@@ -1,7 +1,3 @@
-/// Rejoins `other` onto the end of `self` without copying, if the two
-/// halves are adjacent views into the same shared allocation.
-///
-/// Returns `other` back unchanged if they cannot be joined in place.
 fn try_unsplit(&mut self, other: BytesMut) -> Result<(), BytesMut> {
     if other.capacity() == 0 {
         return Ok(());

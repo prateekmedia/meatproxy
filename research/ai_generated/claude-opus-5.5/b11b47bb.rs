@@ -1,8 +1,3 @@
-/// Copies bytes from `self` into `dst`, advancing the cursor by `dst.len()`.
-///
-/// # Panics
-///
-/// Panics if `self.remaining() < dst.len()`.
 fn copy_to_slice(&mut self, dst: &mut [u8]) {
     assert!(
         self.remaining() >= dst.len(),

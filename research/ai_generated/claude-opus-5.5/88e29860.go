@@ -1,5 +1,3 @@
-// ParseRange parses an nth-expression such as "2", "-1", "3..", "..5" or
-// "2..-2" and returns the corresponding Range. Index 0 is invalid.
 func ParseRange(str *string) (Range, bool) {
 	if str == nil {
 		return Range{}, false

@@ -1,7 +1,3 @@
-/// Returns the next directory to descend into.
-///
-/// Returns `None` once all work is exhausted (or the walk was told to quit),
-/// after which the worker should exit.
 fn get_work(&mut self) -> Option<Work> {
     let mut idle = false;
 

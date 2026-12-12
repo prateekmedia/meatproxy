@@ -1,9 +1,3 @@
-/// Writes every item from `iter` into the next uninitialized slots of the
-/// target slice.
-///
-/// # Panics
-///
-/// Panics if the iterator yields more items than there is room for.
 fn consume_iter<I>(mut self, iter: I) -> Self
 where
     I: IntoIterator<Item = T>,

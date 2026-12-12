@@ -1,6 +1,3 @@
-/// Returns a literal prefix of this pattern if the entire pattern matches
-/// exactly when that prefix matches, i.e. the pattern is `<literal>**`
-/// style with nothing else after the literal part.
 fn prefix(&self) -> Option<String> {
     if self.opts.case_insensitive {
         return None;

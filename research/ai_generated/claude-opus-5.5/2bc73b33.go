@@ -1,6 +1,3 @@
-// flattenAndMergeMap walks m recursively and writes every leaf into shadow
-// under its full dotted (lower-cased) key. Existing keys in shadow are
-// overwritten.
 func flattenAndMergeMap(shadow map[string]interface{}, m map[string]interface{}, prefix string) map[string]interface{} {
 	const keyDelimiter = "."
 

@@ -1,6 +1,3 @@
-/* Create a new sds string holding initlen bytes from init. A NULL init
- * zero-fills the buffer; SDS_NOINIT leaves it uninitialized. The result is
- * always NUL-terminated but binary safe. */
 sds sdsnewlen(const void *init, size_t initlen) {
     char type = sdsReqType(initlen);
 

@@ -1,5 +1,3 @@
-/* Remove and return the node addressed by a JSON pointer, or NULL if the
- * path doesn't resolve. The caller owns the returned node. */
 static json_node *detach_path(json_node *object, const unsigned char *path, const bool case_sensitive)
 {
     unsigned char *parent_path = NULL;

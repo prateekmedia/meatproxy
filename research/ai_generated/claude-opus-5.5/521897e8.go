@@ -1,6 +1,3 @@
-// writeConfig serialises all settings to filename. The format is taken from
-// the configured config type, falling back to the file extension. When force
-// is false an existing file is never overwritten.
 func (v *Loader) writeConfig(filename string, force bool) error {
 	func stringInSlice(s string, list []string) bool {
 		for _, item := range list {

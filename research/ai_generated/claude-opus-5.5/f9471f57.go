@@ -1,6 +1,3 @@
-// LocalFlags returns the flags defined directly on this command, i.e. its
-// own flags plus its own persistent flags, excluding anything inherited from
-// parents.
 func (c *Command) LocalFlags() *flag.FlagSet {
 	c.mergePersistentFlags()
 

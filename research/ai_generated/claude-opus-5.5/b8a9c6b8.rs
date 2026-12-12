@@ -1,5 +1,3 @@
-/// Executes a command, either streaming its output directly or buffering it
-/// so output from parallel invocations doesn't interleave.
 pub fn execute_command(
     mut cmd: Command,
     out_perm: &Mutex<()>,

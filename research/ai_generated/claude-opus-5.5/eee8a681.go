@@ -1,5 +1,3 @@
-// getConfigManager builds a crypt ConfigManager for the given remote
-// provider, using encryption when a secret keyring is configured.
 func getConfigManager(rp config.RemoteProvider) (crypt.ConfigManager, error) {
 	if rp == nil {
 		return nil, errors.New("remote provider is nil")

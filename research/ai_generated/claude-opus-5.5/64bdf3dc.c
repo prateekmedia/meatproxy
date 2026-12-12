@@ -1,5 +1,3 @@
-/* Append a quoted, escaped representation of p[0..len) to s. Non-printable
- * bytes become C-style escapes (\n, \r, ...) or \xHH. */
 sds sdscatrepr(sds s, const char *p, size_t len) {
     s = sdscatlen(s, "\"", 1);
 

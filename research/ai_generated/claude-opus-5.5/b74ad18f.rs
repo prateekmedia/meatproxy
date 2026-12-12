@@ -1,9 +1,3 @@
-/// Converts a uniquely-owned `Vec`-backed buffer into the shared
-/// representation, so it can be cheaply cloned and split.
-///
-/// # Safety
-///
-/// `self` must currently be in the `KIND_VEC` representation.
 unsafe fn promote_to_shared(&mut self, ref_cnt: usize) {
     debug_assert_eq!(self.kind(), KIND_VEC);
     debug_assert!(ref_cnt == 1 || ref_cnt == 2);

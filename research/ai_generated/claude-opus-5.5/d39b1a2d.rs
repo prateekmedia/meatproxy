@@ -1,6 +1,3 @@
-/// How long to buffer results before switching to streaming, so that short
-/// searches can be sorted before printing.
-
 fn spawn_receiver(
     config: &Arc<Config>,
     quit_flag: &Arc<AtomicBool>,

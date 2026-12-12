@@ -1,6 +1,3 @@
-// calculateScore scores an already-located match in text[sidx:eidx] using the
-// same rules as the optimal (V2) algorithm, so results from the faster
-// algorithms sort consistently with V2.
 func calculateScore(caseSensitive bool, normalize bool, text *util.Chars, pattern []rune, sidx int, eidx int, withPos bool) (int, *[]int) {
 	func max16(a, b int16) int16 {
 		if a > b {

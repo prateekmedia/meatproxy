@@ -1,5 +1,3 @@
-#[cfg(windows)]
-#[test]
 fn generate_custom_path_separator_windows() {
     let te = TestEnv::new(DEFAULT_DIRS, DEFAULT_FILES);
 

@@ -1,5 +1,3 @@
-// stack returns a formatted stack trace, skipping the given number of
-// frames, with the source line for each frame where available.
 func stack(skip int) []byte {
 	var (
 		unknown = []byte("???")

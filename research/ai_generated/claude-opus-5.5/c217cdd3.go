@@ -1,5 +1,3 @@
-// djb33 is a djb2 variant that mixes 4 bytes per round and finishes with an
-// extra avalanche step, giving better bit distribution for shard selection.
 func djb33(seed uint32, k string) uint32 {
 	var (
 		l = uint32(len(k))

@@ -1,7 +1,3 @@
-/// Parses the exponent of a number whose mantissa digits have already been
-/// buffered in `self.scratch`. `integer_end` is the number of scratch bytes
-/// that belong to the integer part.
-#[cfg(feature = "float_roundtrip")]
 fn parse_long_exponent(&mut self, positive: bool, integer_end: usize) -> Result<f64> {
     self.eat_char(); // 'e' or 'E'
 

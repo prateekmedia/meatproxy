@@ -1,11 +1,3 @@
-/// Returns a slice of self for the provided range.
-///
-/// This increments the reference count of the underlying memory and returns
-/// a new `Bytes` handle viewing the given range. This is `O(1)`.
-///
-/// # Panics
-///
-/// Panics unless `begin <= end` and `end <= self.len()`.
 pub fn slice(&self, range: impl RangeBounds<usize>) -> Bytes {
     let len = self.len();
 
