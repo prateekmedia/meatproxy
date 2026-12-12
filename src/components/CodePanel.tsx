@@ -138,7 +138,7 @@ export function CodePanel({
             onClick={() => onPick(side)}
           >
             <span>
-              {side === 'left' ? 'Spot Option A as Meat Proxy' : 'Spot Option B as Meat Proxy'}
+              Spot {label} as AI slop
             </span>
             <kbd>{keyHint}</kbd>
           </button>
